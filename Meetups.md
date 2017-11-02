@@ -1,1 +1,1 @@
-* [2nd November 2017](https://github.com/mvasiliniuc/MobileWiki/wiki/Internal-Meetups)
+* [2nd November 2017](https://github.com/mvasiliniuc/MobileWiki/wiki/Meetup-%2301-Purpose-of-Meetups)
