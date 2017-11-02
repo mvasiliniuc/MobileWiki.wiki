@@ -1,0 +1,1 @@
+* [2nd November 2017](https://github.com/mvasiliniuc/MobileWiki/wiki/Internal-Meetups)
