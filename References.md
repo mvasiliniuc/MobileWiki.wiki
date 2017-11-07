@@ -1,4 +1,4 @@
-Purpose of this page is to contain references to relevant articles, documentation, papers, samples in an organized manner. Topics of the references should revolve around software development.
+Purpose of this page is to preserve references to relevant articles, documentation, papers, samples in an organized manner. Topics of the references should revolve around software development.
 
 # Architecture
 
