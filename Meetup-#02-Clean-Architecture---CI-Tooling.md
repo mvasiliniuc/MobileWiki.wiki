@@ -1,4 +1,4 @@
-# Internal Mobile Meetup - 8th of November 2017
+# Internal Mobile Meetup - 15th of November 2017
 
 **Attendees:**
 Secret!
