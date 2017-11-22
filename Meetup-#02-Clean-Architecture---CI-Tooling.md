@@ -31,7 +31,7 @@ Get notes from pics.
 --------------------------------------------------------------------------------------------
 Snapshots:
 
-![1](Resources/IMG_7705.JPG = 100x200)
+![1](Resources/IMG_7705.JPG)
 ![2](Resources/IMG_7706.JPG)
 ![3](Resources/IMG_7707.JPG)
 ![4](Resources/IMG_7708.JPG)
