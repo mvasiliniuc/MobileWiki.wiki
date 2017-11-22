@@ -1,9 +1,11 @@
-## Attendees: Secret!
+# Internal Mobile Meetup - 23th of November 2017
 
-## Agenda:
+**Attendees:**
+Secret!
 
-* Follow-up
-* Clean Architecture / 3 separate repositories - Part 2
-* Ideal CI - Tooling - Part 2
+**Agenda:**
+- Follow-up
+- Clean Architecture - Part 2 
+- Ideal CI - Tooling - Part 2
 
-# Meeting Notes:
+## Meeting Notes:
