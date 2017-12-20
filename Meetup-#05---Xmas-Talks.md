@@ -4,10 +4,10 @@
 Secret!
 
 **Agenda:**
-- Follow-up
-- AppBuilders Schedules & Accomodation
-- Jorje Workshop Day nr. 3 (18-19 Ianuarie
+- AppBuilders Conference Planning
+- Jorje Workshop (18 - 19 January 2018)
 - Plan Future meetups - Dates & Topics
+- Follow-up
 
 ## Meeting Notes:
 TBD
