@@ -5,7 +5,7 @@ Din cand in cand eu o sa intru, formatez si pun o descriere.
 
 # Tools
 
-## New TOOL
+## New Tool
 
 Link: TBD
 
