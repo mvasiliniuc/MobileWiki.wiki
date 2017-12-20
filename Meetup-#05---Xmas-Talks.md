@@ -44,7 +44,7 @@ Bogdan: CI Tools
 ### Follow-up
 #### CI Tooling
 Bogdan Presents Slides containing Actors & Areas & Flows of CI.
-Presentation: Resources/CIDs-vision.key
+Presentation: [](Resources/CIDs-vision.key)
 
 From Victor: Reports from SonarCube: https://sonarcloud.io/dashboard?id=org.apache.commons%3Acommons-collections4
 
