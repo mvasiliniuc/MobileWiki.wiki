@@ -52,4 +52,7 @@ From Victor: Reports from SonarCube: https://sonarcloud.io/dashboard?id=org.apac
 Future steps: Danger integration (Bogdan).
 Review progress on Jenkins. Acces using user/pass on Bogdan's machine.
 
-Clean Architecture
+### Clean Architecture
+TODO: Move HTML output in Github pages.github.com
+
+Next steps: Design all interactors. Design UI.
