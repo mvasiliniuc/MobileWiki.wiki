@@ -35,9 +35,15 @@ Topics: Jorje Workshop.
 ### Office
 
 Range: ±800
-Areas: Andrei Muresanu - Gheorgheni - Marasti etc.
+Areas: Andrei Muresanu - Gheorgheni - Marasti - Intre Lacuri etc.
 Facilitati: Dus, Meeting Room.
 
 ### Follow-up
 
+#### Clean Architecture
+Mircea: Continue with UML based on Jorje response and collect problems.
+Dorin:  Continue with UI and collect problems.
+Bogdan: Catching up on Clean.
 
+#### CI
+Skip two iterations.
