@@ -17,9 +17,10 @@ Secret!
 ### AppBuilders Conference Planning
 
 Dorin: 14 - 19 / Cluj - Bergamo.
-Am decis ca mergem impreuna toti la fel asadar datele raman: 14 - 19.
-Destinatii: Milan/Como - Lugano - Milan/Como/Bergamo.
-Cautam cazare de 6/7 persoane.
+
+* Am decis ca mergem impreuna toti la fel asadar datele raman: 14 - 19.
+* Destinatii: Milan/Como - Lugano - Milan/Como/Bergamo.
+* Cautam cazare de 6/7 persoane.
 
 ### Jorje Workshop
 
