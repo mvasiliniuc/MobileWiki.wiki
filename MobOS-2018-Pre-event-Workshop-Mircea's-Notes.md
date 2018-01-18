@@ -8,7 +8,7 @@ MVC is designed using the following design patterns:
 * https://en.wikipedia.org/wiki/Strategy_pattern (For changing behavior at runtime. Example: Table view delegate)
 * https://en.wikipedia.org/wiki/Composite_pattern (For changing multiple identical components at one. Example: UIView hidden, enabled, etc.)
 
-
+Øredev 2017 - Jorge D. Ortiz-Fuentes - Implementing Concurrency in an Advanced Architecture
 https://vimeo.com/243357872
 
 Robot Builder
