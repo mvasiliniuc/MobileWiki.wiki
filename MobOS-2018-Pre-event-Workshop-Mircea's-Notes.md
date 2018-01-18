@@ -19,3 +19,7 @@ Clean Architecture based on
 * http://jeffreypalermo.com/blog/the-onion-architecture-part-1/
 * http://www.artima.com/articles/dci_vision.html
 
+
+https://en.wikipedia.org/wiki/Donald_Knuth
+https://en.wikipedia.org/wiki/The_Art_of_Computer_Programming
+
