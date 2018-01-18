@@ -4,9 +4,9 @@ Clean Architecture Notes:
 http://hannesdorfmann.com/android/model-view-intent
 
 MVC is designed using the following design patterns:
-https://en.wikipedia.org/wiki/Observer_pattern
-https://en.wikipedia.org/wiki/Strategy_pattern (For changing behavior at runtime. Example: Table view delegate)
-https://en.wikipedia.org/wiki/Composite_pattern (For changing multiple identical components at one. Example: UIView hidden, enabled, etc.)
+* https://en.wikipedia.org/wiki/Observer_pattern
+* https://en.wikipedia.org/wiki/Strategy_pattern (For changing behavior at runtime. Example: Table view delegate)
+* https://en.wikipedia.org/wiki/Composite_pattern (For changing multiple identical components at one. Example: UIView hidden, enabled, etc.)
 
 
 https://vimeo.com/243357872
@@ -16,5 +16,6 @@ Robot Builder
 Real Programmers
 
 Clean Architecture based on
-http://jeffreypalermo.com/blog/the-onion-architecture-part-1/
-http://www.artima.com/articles/dci_vision.html
+* http://jeffreypalermo.com/blog/the-onion-architecture-part-1/
+* http://www.artima.com/articles/dci_vision.html
+
