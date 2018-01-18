@@ -1,4 +1,4 @@
-MobOS 2018 - Pre-event Workshops
+MobOS 2018 - Pre-event Workshops - Mircea's Notes
 Clean Architecture Notes:
 
 http://hannesdorfmann.com/android/model-view-intent
