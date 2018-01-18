@@ -21,6 +21,6 @@ Clean Architecture based on
 
 
 References:
-https://en.wikipedia.org/wiki/Donald_Knuth
-https://en.wikipedia.org/wiki/The_Art_of_Computer_Programming
+* https://en.wikipedia.org/wiki/Donald_Knuth
+* https://en.wikipedia.org/wiki/The_Art_of_Computer_Programming
 
