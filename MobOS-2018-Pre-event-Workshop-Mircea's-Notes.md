@@ -24,3 +24,4 @@ References:
 * https://en.wikipedia.org/wiki/Donald_Knuth
 * https://en.wikipedia.org/wiki/The_Art_of_Computer_Programming
 
+* https://www.amazon.com/Domain-Driven-Design-Tackling-Complexity-Software/dp/0321125215
