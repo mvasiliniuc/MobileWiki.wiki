@@ -11,7 +11,7 @@ MVC is designed using the following design patterns:
 Øredev 2017 - Jorge D. Ortiz-Fuentes - Implementing Concurrency in an Advanced Architecture
 https://vimeo.com/243357872
 
-Hands-on Projects:
+Workshop Projects:
 * Robot Builder
 * Real Programmers
 
