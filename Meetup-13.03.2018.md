@@ -19,16 +19,14 @@ Dorin mentioned a clang flag to highlight localization strings that do NOT have 
 __"optin.osx.cocoa.localibility.NonLocalizedStringChecker"__
 * http://clang-analyzer.llvm.org/faq.html#unlocalized_string
 
-### Other mentions:
-http://fuckingclangwarnings.com/
-https://clang.llvm.org/docs/DiagnosticsReference.html#wwrite-strings
-https://twitter.com/steipete?lang=en
-
 ### Sonar Cube Demo from Victor (Android project)
 
 ### Mainframer
 Tool that allows you to move build process from a local machine to a remote one.
 https://github.com/gojuno/mainframer
 
-
+### Other mentions:
+http://fuckingclangwarnings.com/
+https://clang.llvm.org/docs/DiagnosticsReference.html#wwrite-strings
+https://twitter.com/steipete?lang=en
 
