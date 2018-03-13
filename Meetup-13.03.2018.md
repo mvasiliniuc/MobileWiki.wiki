@@ -7,23 +7,24 @@ Secret!
 - None
 
 ## Meeting Notes:
-- Apple Glot: https://developer.apple.com/library/content/documentation/MacOSX/Conceptual/BPInternational/MaintaingYourOwnStringsFiles/MaintaingYourOwnStringsFiles.html
+H2 Apple Glot: https://developer.apple.com/library/content/documentation/MacOSX/Conceptual/BPInternational/MaintaingYourOwnStringsFiles/MaintaingYourOwnStringsFiles.html
 
-- R.Swift:
+H2 R.Swift:
 https://github.com/mac-cain13/R.swift
 
+H3
 Dorin mentioned a clang flag to highlight localization strings that do NOT have localization support:
 __"optin.osx.cocoa.localibility.NonLocalizedStringChecker"__
 * http://clang-analyzer.llvm.org/faq.html#unlocalized_string
 
-- Other mentions:
+H2 Other mentions:
 http://fuckingclangwarnings.com/
 https://clang.llvm.org/docs/DiagnosticsReference.html#wwrite-strings
 https://twitter.com/steipete?lang=en
 
-- Sonar Cube Demo from Victor (Android project)
+H2 Sonar Cube Demo from Victor (Android project)
 
-- Mainframer: Tool that allows you to move build process from a local machine to a remote one.
+H2 Mainframer: Tool that allows you to move build process from a local machine to a remote one.
 https://github.com/gojuno/mainframer
 
 
