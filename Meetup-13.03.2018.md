@@ -7,7 +7,9 @@ Secret!
 - None
 
 ## Meeting Notes:
-### Apple Glot: https://developer.apple.com/library/content/documentation/MacOSX/Conceptual/BPInternational/MaintaingYourOwnStringsFiles/MaintaingYourOwnStringsFiles.html
+
+### Apple Glot
+https://developer.apple.com/library/content/documentation/MacOSX/Conceptual/BPInternational/MaintaingYourOwnStringsFiles/MaintaingYourOwnStringsFiles.html
 
 ### R.Swift:
 https://github.com/mac-cain13/R.swift
@@ -24,7 +26,8 @@ https://twitter.com/steipete?lang=en
 
 ### Sonar Cube Demo from Victor (Android project)
 
-### Mainframer: Tool that allows you to move build process from a local machine to a remote one.
+### Mainframer
+Tool that allows you to move build process from a local machine to a remote one.
 https://github.com/gojuno/mainframer
 
 
