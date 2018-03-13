@@ -30,3 +30,5 @@ http://fuckingclangwarnings.com/
 https://clang.llvm.org/docs/DiagnosticsReference.html#wwrite-strings
 https://twitter.com/steipete?lang=en
 
+### Fastlane Demo from Bogdan (iOS project)
+* Delivery File, Fastlane File, Snapshots/Screenshots
