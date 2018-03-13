@@ -12,6 +12,7 @@ Secret!
 - R.Swift:
 https://github.com/mac-cain13/R.swift
 
-- http://fuckingclangwarnings.com/
-- https://clang.llvm.org/docs/DiagnosticsReference.html#wwrite-strings
-- https://twitter.com/steipete?lang=en
+- Other mentions:
+http://fuckingclangwarnings.com/
+https://clang.llvm.org/docs/DiagnosticsReference.html#wwrite-strings
+https://twitter.com/steipete?lang=en
