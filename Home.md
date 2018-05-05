@@ -1,3 +1,3 @@
 Welcome to the MobileWiki wiki!
 
-Go to [Meetups](https://github.com/mvasiliniuc/MobileWiki/wiki/Meetups)
+Each Mobile Meetup has a dedicated page. Please go thru child pages.
