@@ -1,2 +1,0 @@
-* [2nd November 2017](https://github.com/mvasiliniuc/MobileWiki/wiki/Meetup-%2301-Purpose-of-Meetups)
-* [8th November 2017](https://github.com/mvasiliniuc/MobileWiki/wiki/Meetup-%2302-Clean-Architecture---CI-Tooling)
