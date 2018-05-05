@@ -10,21 +10,6 @@ Secret!
 - Follow-up
 
 ## Meeting Notes:
-### AppBuilders
-Dates:
-Var 1: Sam/Dum (14/15) - Miercuri (18)
-Var 2: Sam/Dum (14/15) - Sam/Dum (21/22)
-
-Transportation:
-Var 1: Bergamo
-Var 2: Memmingen
-Var 3: Basel
-
-Look for busses/trains/car rental.
-
-Accommodation:
-Var 1: All days in Switzerland
-Var 2: 3 days in Switzerland rest of it ...somewhere where is cheap.
 
 ### Jorje Workshop (18 - 19 January 2018)
 Deadline: Today
